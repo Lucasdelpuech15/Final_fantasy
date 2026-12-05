@@ -25,7 +25,7 @@ HEROS_PV = 150
 HEROS_ATTAQUE = 10
 HEROS_POTIONS = 3
 SOIN_POTION = 20                # PV rendus par une potion (améliorable avec une "super potion")
-PROBA_POTION = 0.10             # chance qu'un monstre vaincu laisse tomber une potion
+PROBA_POTION = 0.15             # chance qu'un monstre vaincu laisse tomber une potion
 
 # --- XP et niveaux ---
 XP_BASE = 12                    # XP pour passer du niveau N au niveau N+1 :
